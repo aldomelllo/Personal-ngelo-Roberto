@@ -1,0 +1,1235 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ângelo Roberto | Personal Trainer — Alta Performance &amp; Transformação Física em Porto Velho</title>
+  <meta name="description" content="Consultoria fitness de alto padrão e atendimento presencial em Porto Velho - RO com Ângelo Roberto Personal Trainer. Treinos personalizados focados em hipertrofia, emagrecimento e performance. Nota 5.0 no Google." />
+  <meta name="theme-color" content="#090A0D" />
+
+  <!-- Favicon Inline em SVG Verde-Limão Volt / Grafite AR -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%23090A0D'/%3E%3Ccircle cx='50' cy='50' r='43' fill='none' stroke='%23C4FF00' stroke-width='3.5'/%3E%3Ctext x='50' y='63' text-anchor='middle' font-family='sans-serif' font-weight='900' font-size='40' fill='%23FFFFFF'%3EAR%3C/text%3E%3C/svg%3E" />
+
+  <!-- Google Fonts: Montserrat (títulos atléticos de alto impacto) + Plus Jakarta Sans (leitura nítida) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            pro: {
+              obsidian: '#090A0D',
+              dark: '#0E1015',
+              card: '#14171F',
+              elevated: '#1B1F2A',
+              border: '#262B38',
+              gold: '#C4FF00',
+              goldBright: '#D4FF33',
+              goldDeep: '#9EE000',
+              ivory: '#F8FAFC',
+              muted: '#94A3B8'
+            }
+          },
+          fontFamily: {
+            display: ['Montserrat', 'sans-serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif']
+          },
+          boxShadow: {
+            'gold-glow': '0 14px 36px -6px rgba(196, 255, 0, 0.36)',
+            'gold-border': '0 0 0 1px rgba(196, 255, 0, 0.48), 0 24px 48px -15px rgba(0, 0, 0, 0.85)',
+            'premium': '0 24px 50px -15px rgba(0, 0, 0, 0.85)'
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Fundo Dark Luxury / Performance com iluminação ambiente verde-limão volt */
+    body {
+      background-color: #090A0D;
+      color: #F8FAFC;
+      background-image:
+        radial-gradient(circle at 80% 8%, rgba(196, 255, 0, 0.13) 0%, transparent 45%),
+        radial-gradient(circle at 12% 42%, rgba(158, 224, 0, 0.06) 0%, transparent 50%),
+        radial-gradient(circle at 85% 85%, rgba(196, 255, 0, 0.09) 0%, transparent 45%);
+    }
+
+    /* Grade sutil de engenharia esportiva no Hero */
+    .bg-athlete-grid {
+      background-size: 52px 52px;
+      background-image:
+        linear-gradient(to right, rgba(38, 43, 56, 0.35) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(38, 43, 56, 0.35) 1px, transparent 1px);
+    }
+
+    /* Botão principal Verde-Limão Volt Metálico */
+    .btn-gold {
+      background: linear-gradient(135deg, #D4FF33 0%, #C4FF00 55%, #9EE000 100%);
+      color: #090A0D;
+      transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .btn-gold:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 16px 34px -6px rgba(196, 255, 0, 0.52);
+      filter: brightness(1.04);
+    }
+
+    /* Card Glassmorphic Escuro Premium */
+    .luxury-card {
+      background: linear-gradient(180deg, rgba(20, 23, 31, 0.94) 0%, rgba(14, 16, 21, 0.96) 100%);
+      backdrop-filter: blur(14px);
+      border: 1px solid rgba(38, 43, 56, 0.95);
+      transition: border-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .luxury-card:hover {
+      border-color: rgba(196, 255, 0, 0.55);
+      transform: translateY(-4px);
+      box-shadow: 0 24px 48px -15px rgba(196, 255, 0, 0.14);
+    }
+
+    /* Animação Reveal ao rolar */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.75s cubic-bezier(0.16, 1, 0.3, 1), transform 0.75s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Pulso no botão flutuante do WhatsApp */
+    @keyframes waGoldPulse {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.45); }
+      70% { box-shadow: 0 0 0 14px rgba(37, 211, 102, 0); }
+    }
+    .whatsapp-float {
+      animation: waGoldPulse 2.7s infinite;
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-pro-gold selection:text-pro-obsidian overflow-x-hidden">
+
+  <!-- ==================== 1. HEADER FIXO DE ALTO PADRÃO ==================== -->
+  <header class="fixed top-0 inset-x-0 z-50 bg-pro-obsidian/90 backdrop-blur-xl border-b border-pro-border/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      
+      <!-- Logotipo Oficial Ângelo Roberto (Emblema Circular AR + Silhueta Atlética) -->
+      <a href="#inicio" class="flex items-center gap-3.5 group focus:outline-none" aria-label="Ângelo Roberto Personal Trainer">
+        <div class="relative w-12 h-12 sm:w-13 sm:h-13 rounded-full bg-pro-obsidian border border-pro-gold/40 shadow-sm flex-shrink-0 group-hover:scale-105 transition-transform overflow-hidden">
+          <svg viewBox="0 0 120 120" class="w-full h-full" role="img" aria-label="Logo Oficial Ângelo Roberto Personal Trainer">
+            <circle cx="60" cy="60" r="57" fill="#090A0D" />
+            <circle cx="60" cy="60" r="52" fill="none" stroke="#FFFFFF" stroke-width="3.2" />
+            <circle cx="60" cy="60" r="46" fill="#12141A" />
+            <!-- Monograma AR em bloco branco -->
+            <text x="60" y="75" text-anchor="middle" font-family="'Montserrat', sans-serif" font-weight="900" font-size="62" fill="#FFFFFF" letter-spacing="-3">AR</text>
+            <!-- Silhueta atlética central sobreposta -->
+            <g fill="#090A0D">
+              <circle cx="61" cy="27" r="4.2" />
+              <path d="M56 32 C61 31, 65 34, 65 40 L63 53 L67 66 L61 81 L57 81 L60 66 L56 54 L52 63 L48 56 L54 46 L52 38 L46 43 L44 40 L52 33 Z" />
+              <path d="M52 61 L47 52 L50 50 L54 58 Z" />
+            </g>
+            <!-- Texto inferior -->
+            <text x="60" y="88" text-anchor="middle" font-family="'Montserrat', sans-serif" font-weight="800" font-size="7.8" fill="#FFFFFF" letter-spacing="0.4">ÂNGELO ROBERTO</text>
+            <text x="60" y="96" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="500" font-size="5.6" fill="#C4FF00" letter-spacing="1.4">Personal Trainer</text>
+          </svg>
+        </div>
+
+        <div class="leading-tight">
+          <span class="font-display font-extrabold text-base sm:text-lg text-pro-ivory block tracking-tight group-hover:text-pro-goldBright transition-colors">
+            ÂNGELO ROBERTO
+          </span>
+          <span class="text-[10px] sm:text-[11px] font-bold uppercase tracking-[0.22em] text-pro-gold block">
+            Personal Trainer
+          </span>
+        </div>
+      </a>
+
+      <!-- Navegação Desktop -->
+      <nav class="hidden lg:flex items-center gap-7 text-xs font-bold uppercase tracking-wider text-pro-muted">
+        <a href="#sobre" class="hover:text-pro-goldBright transition-colors">O Método</a>
+        <a href="#metodologia" class="hover:text-pro-goldBright transition-colors">Como Funciona</a>
+        <a href="#resultados" class="hover:text-pro-goldBright transition-colors">Resultados &amp; Alunos</a>
+        <a href="#planos" class="hover:text-pro-goldBright transition-colors">Planos</a>
+        <a href="#faq" class="hover:text-pro-goldBright transition-colors">Dúvidas</a>
+        <a href="#localizacao" class="hover:text-pro-goldBright transition-colors">Porto Velho</a>
+      </nav>
+
+      <!-- CTA Direto + Menu Mobile -->
+      <div class="flex items-center gap-3">
+        <a href="#aplicacao"
+           class="btn-gold font-display font-extrabold text-xs sm:text-sm px-4 sm:px-6 py-2.5 rounded-full inline-flex items-center gap-2 shadow-gold-glow">
+          <span>Falar Agora</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+          </svg>
+        </a>
+
+        <button id="mobile-menu-btn" type="button" aria-label="Abrir menu"
+                class="lg:hidden p-2.5 rounded-full bg-pro-card border border-pro-border text-pro-ivory hover:border-pro-gold transition-colors">
+          <svg id="icon-open" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="icon-close" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menu Mobile Dropdown -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-pro-dark border-b border-pro-border px-6 py-5 space-y-3">
+      <a href="#sobre" class="mobile-link block py-2 text-sm font-bold uppercase tracking-wider text-pro-ivory hover:text-pro-goldBright">Transforme Seu Corpo</a>
+      <a href="#metodologia" class="mobile-link block py-2 text-sm font-bold uppercase tracking-wider text-pro-ivory hover:text-pro-goldBright">Metodologia (4 Passos)</a>
+      <a href="#resultados" class="mobile-link block py-2 text-sm font-bold uppercase tracking-wider text-pro-ivory hover:text-pro-goldBright">Resultados &amp; Depoimentos</a>
+      <a href="#planos" class="mobile-link block py-2 text-sm font-bold uppercase tracking-wider text-pro-goldBright">Planos de Consultoria</a>
+      <a href="#faq" class="mobile-link block py-2 text-sm font-bold uppercase tracking-wider text-pro-ivory hover:text-pro-goldBright">Perguntas Frequentes</a>
+      <a href="#aplicacao" class="mobile-link block py-2 text-sm font-bold uppercase tracking-wider text-pro-goldBright">Aplicação / Avaliação</a>
+      <a href="#localizacao" class="mobile-link block py-2 text-sm font-bold uppercase tracking-wider text-pro-ivory hover:text-pro-goldBright">Localização • Porto Velho</a>
+    </div>
+  </header>
+
+  <!-- ==================== 2. HERO SECTION SPLIT EDITORIAL (ESTILO CAPA DE IMPACTO) ==================== -->
+  <section id="inicio" class="relative pt-24 pb-16 sm:pt-32 sm:pb-24 min-h-[88vh] flex items-center overflow-hidden bg-pro-obsidian">
+    <!-- Detalhe diagonal Verde-Limão Volt no canto esquerdo (inspirado na referência) -->
+    <div class="hidden lg:block pointer-events-none absolute inset-y-0 left-0 w-[26%] bg-pro-gold" style="clip-path: polygon(0 0, 58% 0, 100% 100%, 0% 100%);"></div>
+    <div class="pointer-events-none absolute top-1/3 right-1/4 w-[440px] h-[440px] bg-pro-gold/10 rounded-full blur-[130px]"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+        
+        <!-- Coluna Esquerda: Retrato em Alta Definição sem poluição por cima -->
+        <div class="lg:col-span-5 reveal">
+          <div class="relative mx-auto max-w-md lg:max-w-none">
+            <!-- Borda sutil luminosa -->
+            <div class="relative rounded-[2rem] overflow-hidden bg-[#0E1015] border border-white/10 shadow-[0_30px_70px_-15px_rgba(0,0,0,0.95)]">
+              <img
+                src="https://angelo-roberto-bio.vercel.app/image/perfil.png"
+                onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&w=900&q=90';"
+                alt="Ângelo Roberto - Personal Trainer"
+                class="w-full h-[460px] sm:h-[560px] object-cover object-top"
+              />
+              <!-- Degradê limpo apenas na base para fusão com o fundo escuro -->
+              <div class="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-[#090A0D] to-transparent"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Coluna Direita: Tipografia Limpa e Imponente -->
+        <div class="lg:col-span-7 reveal lg:pl-4">
+          <!-- Linha + Identificação do Treinador -->
+          <div class="flex items-center gap-3.5 mb-4">
+            <span class="w-10 h-1 bg-pro-gold rounded-full"></span>
+            <span class="font-display text-xs sm:text-sm font-extrabold uppercase tracking-[0.22em] text-pro-goldBright">
+              Ângelo Roberto • Personal Trainer
+            </span>
+          </div>
+
+          <!-- Título Principal Limpo em Duas Cores -->
+          <h1 class="font-display text-4xl sm:text-5xl lg:text-[58px] font-black uppercase tracking-tight leading-[1.05]">
+            <span class="text-pro-goldBright block">Transforme seu corpo</span>
+            <span class="text-pro-ivory block mt-1">em uma máquina de queima.</span>
+          </h1>
+
+          <!-- Descrição Direta e Enxuta -->
+          <p class="text-base sm:text-lg text-pro-muted leading-relaxed max-w-xl mt-6 mb-9">
+            Sem canetas emagrecedoras e sem efeito sanfona — mesmo com rotina corrida — usando um protocolo estratégico que combina treino inteligente e nutrição de forma precisa.
+          </p>
+
+          <!-- Botões Estilo Pílula com Ícone Circular (Igual à referência) -->
+          <div class="flex flex-wrap items-center gap-4">
+            <a href="https://wa.me/5569993923619?text=Ol%C3%A1%2C%20%C3%82ngelo%20Roberto!%20Vim%20pelo%20site%20e%20quero%20come%C3%A7ar%20minha%20transforma%C3%A7%C3%A3o%20f%C3%ADsica."
+               target="_blank" rel="noopener noreferrer"
+               class="group inline-flex items-center gap-4 pl-7 pr-2.5 py-2.5 rounded-full border-2 border-pro-gold bg-pro-obsidian/80 hover:bg-pro-gold text-pro-ivory hover:text-pro-obsidian font-display font-extrabold text-xs sm:text-sm uppercase tracking-wider transition-all duration-300 shadow-gold-glow">
+              <span>Falar com o Treinador</span>
+              <span class="w-10 h-10 rounded-full bg-pro-gold group-hover:bg-pro-obsidian text-pro-obsidian group-hover:text-pro-goldBright flex items-center justify-center transition-colors">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.6" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+                </svg>
+              </span>
+            </a>
+
+            <a href="#planos"
+               class="px-7 py-4 rounded-full bg-pro-card/80 border border-pro-border hover:border-pro-gold text-pro-ivory font-display font-bold text-xs sm:text-sm uppercase tracking-wider transition-all">
+              Ver Planos
+            </a>
+          </div>
+
+          <!-- Prova Social Discreta e Elegante -->
+          <div class="flex flex-wrap items-center gap-6 mt-10 pt-7 border-t border-pro-border/70 text-xs sm:text-sm">
+            <div class="flex items-center gap-2">
+              <span class="text-pro-goldBright font-black text-base">5.0 ★</span>
+              <span class="text-pro-muted">26 avaliações no Google</span>
+            </div>
+            <span class="text-pro-border">•</span>
+            <span class="text-pro-ivory font-semibold">Porto Velho - RO &amp; Consultoria Online</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 3. TRANSFORME SEU CORPO (MANIFESTO DO MÉTODO) ==================== -->
+  <section id="sobre" class="py-20 sm:py-28 bg-pro-dark/90 border-y border-pro-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <div class="lg:col-span-6 space-y-6 reveal">
+          <span class="text-xs font-bold uppercase tracking-[0.25em] text-pro-goldBright">Planejamento Estratégico</span>
+          <h2 class="font-display text-3xl sm:text-5xl font-black text-pro-ivory leading-tight">
+            Transforme Seu <span class="text-pro-goldBright">Corpo</span>
+          </h2>
+
+          <p class="text-lg font-semibold text-pro-ivory leading-relaxed">
+            Perca gordura, construa massa muscular e mude o seu corpo de forma visível — sem depender de motivação ou fórmulas genéricas.
+          </p>
+
+          <p class="text-base text-pro-muted leading-relaxed">
+            Aqui você segue um método estruturado que combina <strong class="text-pro-ivory">treino inteligente, estratégia nutricional e controle do seu gasto calórico</strong> para gerar resultados reais e progressivos.
+          </p>
+
+          <p class="text-base text-pro-muted leading-relaxed">
+            Nada de “treino pronto” ou dieta aleatória. Cada ajuste é feito com base no seu corpo, rotina e resposta fisiológica — para garantir evolução contínua, sem estagnação.
+          </p>
+
+          <div class="p-5 rounded-2xl bg-pro-card border-l-4 border-pro-gold">
+            <p class="font-display font-bold text-base sm:text-lg text-pro-ivory">
+              "Você não apenas treina — você executa um plano desenhado para obrigar o seu corpo a mudar."
+            </p>
+          </div>
+        </div>
+
+        <!-- Coluna Direita: Os 3 Pilares da Metodologia -->
+        <div class="lg:col-span-6 reveal">
+          <div class="luxury-card rounded-3xl p-7 sm:p-10 border-pro-gold/30 space-y-6">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-widest text-pro-goldBright">Filosofia de Trabalho</span>
+              <h3 class="font-display text-2xl sm:text-3xl font-extrabold text-pro-ivory mt-1">Metodologia</h3>
+            </div>
+
+            <div class="space-y-4">
+              <div class="p-4 rounded-2xl bg-pro-obsidian/80 border border-pro-border flex items-start gap-4">
+                <span class="w-9 h-9 rounded-xl bg-pro-gold/15 text-pro-goldBright font-display font-black flex items-center justify-center flex-shrink-0">01</span>
+                <p class="text-sm text-pro-muted leading-relaxed">
+                  A metodologia é baseada em <strong class="text-pro-ivory">treinamento individualizado</strong>, respeitando o nível, objetivo e rotina de cada aluno.
+                </p>
+              </div>
+
+              <div class="p-4 rounded-2xl bg-pro-obsidian/80 border border-pro-border flex items-start gap-4">
+                <span class="w-9 h-9 rounded-xl bg-pro-gold/15 text-pro-goldBright font-display font-black flex items-center justify-center flex-shrink-0">02</span>
+                <p class="text-sm text-pro-muted leading-relaxed">
+                  O foco principal é gerar resultado com <strong class="text-pro-ivory">constância</strong>, através de progressão segura de cargas, organização estratégica e acompanhamento.
+                </p>
+              </div>
+
+              <div class="p-4 rounded-2xl bg-pro-obsidian/80 border border-pro-border flex items-start gap-4">
+                <span class="w-9 h-9 rounded-xl bg-pro-gold/15 text-pro-goldBright font-display font-black flex items-center justify-center flex-shrink-0">03</span>
+                <p class="text-sm text-pro-muted leading-relaxed">
+                  O aluno não recebe apenas um treino, mas sim um <strong class="text-pro-ivory">processo completo de evolução física e disciplina</strong>.
+                </p>
+              </div>
+            </div>
+
+            <div class="pt-2">
+              <a href="#aplicacao" class="btn-gold w-full py-4 px-6 rounded-full font-display font-extrabold text-sm text-center block shadow-gold-glow">
+                Quero Iniciar Meu Planejamento
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 4. ENTENDA COMO FUNCIONA (4 ETAPAS) ==================== -->
+  <section id="metodologia" class="py-20 sm:py-28">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-2xl mx-auto mb-16 reveal">
+        <span class="text-xs font-bold uppercase tracking-[0.25em] text-pro-goldBright">Passo a Passo</span>
+        <h2 class="font-display text-3xl sm:text-5xl font-black text-pro-ivory mt-2">
+          Entenda Como Funciona
+        </h2>
+        <p class="text-sm sm:text-base text-pro-muted mt-3">
+          Quatro pilares integrados para garantir que cada semana de treino aproxime você do seu melhor físico.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        
+        <!-- Etapa 1: Anamnese -->
+        <article class="luxury-card rounded-3xl p-7 flex flex-col justify-between reveal">
+          <div>
+            <div class="flex items-center justify-between mb-6">
+              <span class="w-12 h-12 rounded-2xl bg-pro-gold/15 border border-pro-gold/30 text-pro-goldBright flex items-center justify-center">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h3.75M9 15h3.75M9 18h3.75m3 .75H18a2.25 2.25 0 002.25-2.25V6.108c0-1.135-.845-2.098-1.976-2.192a48.424 48.424 0 00-1.123-.08m-5.801 0c-.065.21-.1.433-.1.664 0 .414.336.75.75.75h4.5a.75.75 0 00.75-.75 2.25 2.25 0 00-.1-.664m-5.8 0A2.251 2.251 0 0113.5 2.25H15c1.012 0 1.867.668 2.15 1.586m-5.8 0c-.376.023-.75.05-1.124.08C9.095 4.01 8.25 4.973 8.25 6.108V8.25m0 0H4.875c-.621 0-1.125.504-1.125 1.125v11.25c0 .621.504 1.125 1.125 1.125h9.75c.621 0 1.125-.504 1.125-1.125V9.375c0-.621-.504-1.125-1.125-1.125H8.25z" />
+                </svg>
+              </span>
+              <span class="font-display font-black text-3xl text-pro-gold/25">01</span>
+            </div>
+            <h3 class="font-display text-xl font-extrabold text-pro-ivory mb-2.5">Anamnese</h3>
+            <p class="text-sm text-pro-muted leading-relaxed mb-6">
+              Um questionário completo para te conhecer melhor, mapear histórico físico, rotina e criar o seu planejamento 100% personalizado.
+            </p>
+          </div>
+          <a href="#aplicacao" class="inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider text-pro-goldBright hover:underline">
+            <span>Vamos Começar</span>
+            <span>→</span>
+          </a>
+        </article>
+
+        <!-- Etapa 2: Treino de Força -->
+        <article class="luxury-card rounded-3xl p-7 flex flex-col justify-between reveal">
+          <div>
+            <div class="flex items-center justify-between mb-6">
+              <span class="w-12 h-12 rounded-2xl bg-pro-gold/15 border border-pro-gold/30 text-pro-goldBright flex items-center justify-center">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z" />
+                </svg>
+              </span>
+              <span class="font-display font-black text-3xl text-pro-gold/25">02</span>
+            </div>
+            <h3 class="font-display text-xl font-extrabold text-pro-ivory mb-2.5">Treino de Força</h3>
+            <p class="text-sm text-pro-muted leading-relaxed mb-6">
+              Sequência de treinos dinâmicos organizados em uma periodização eficiente, progressão de cargas e vídeos explicativos sem monotonia.
+            </p>
+          </div>
+          <a href="#aplicacao" class="inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider text-pro-goldBright hover:underline">
+            <span>Vamos Começar</span>
+            <span>→</span>
+          </a>
+        </article>
+
+        <!-- Etapa 3: Treino Cardio -->
+        <article class="luxury-card rounded-3xl p-7 flex flex-col justify-between reveal">
+          <div>
+            <div class="flex items-center justify-between mb-6">
+              <span class="w-12 h-12 rounded-2xl bg-pro-gold/15 border border-pro-gold/30 text-pro-goldBright flex items-center justify-center">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" />
+                </svg>
+              </span>
+              <span class="font-display font-black text-3xl text-pro-gold/25">03</span>
+            </div>
+            <h3 class="font-display text-xl font-extrabold text-pro-ivory mb-2.5">Treino Cardio</h3>
+            <p class="text-sm text-pro-muted leading-relaxed mb-6">
+              Rotinas de cardio estrategicamente dosadas para o seu objetivo específico, maximizando a queima calórica sem comprometer a massa magra.
+            </p>
+          </div>
+          <a href="#aplicacao" class="inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider text-pro-goldBright hover:underline">
+            <span>Vamos Começar</span>
+            <span>→</span>
+          </a>
+        </article>
+
+        <!-- Etapa 4: Alimentação -->
+        <article class="luxury-card rounded-3xl p-7 flex flex-col justify-between reveal">
+          <div>
+            <div class="flex items-center justify-between mb-6">
+              <span class="w-12 h-12 rounded-2xl bg-pro-gold/15 border border-pro-gold/30 text-pro-goldBright flex items-center justify-center">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25" />
+                </svg>
+              </span>
+              <span class="font-display font-black text-3xl text-pro-gold/25">04</span>
+            </div>
+            <h3 class="font-display text-xl font-extrabold text-pro-ivory mb-2.5">Alimentação</h3>
+            <p class="text-sm text-pro-muted leading-relaxed mb-6">
+              Orientação prática e pack exclusivo de e-books com receitas saudáveis e saborosas para potencializar sua composição corporal.
+            </p>
+          </div>
+          <a href="#aplicacao" class="inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider text-pro-goldBright hover:underline">
+            <span>Vamos Começar</span>
+            <span>→</span>
+          </a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 5. RESULTADOS REAIS & PROVA SOCIAL ==================== -->
+  <section id="resultados" class="py-20 sm:py-28 bg-pro-dark/90 border-y border-pro-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Cabeçalho Resultados Reais -->
+      <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+        <span class="text-xs font-bold uppercase tracking-[0.25em] text-pro-goldBright">Evolução Comprovada</span>
+        <h2 class="font-display text-3xl sm:text-5xl font-black text-pro-ivory mt-2">
+          Resultados Reais
+        </h2>
+        <p class="text-sm sm:text-base text-pro-muted mt-3">
+          Transformações reais de alunos que aplicaram o método com disciplina e acompanhamento próximo.
+        </p>
+      </div>
+
+      <!-- Grade das 4 Fotos Oficiais de Transformação (com fallbacks elegantes) -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-20 reveal">
+        
+        <div class="luxury-card rounded-3xl overflow-hidden group">
+          <div class="relative h-72 bg-pro-obsidian overflow-hidden">
+            <img
+              src="https://angelo-roberto-bio.vercel.app/result1.jpg"
+              onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=700&q=80';"
+              alt="Resultado de Hipertrofia - Ângelo Roberto Personal Trainer"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-pro-obsidian via-transparent to-transparent"></div>
+            <span class="absolute bottom-3 left-3 px-3 py-1 rounded-full bg-pro-gold text-pro-obsidian text-xs font-extrabold">
+              Resultado de Hipertrofia
+            </span>
+          </div>
+        </div>
+
+        <div class="luxury-card rounded-3xl overflow-hidden group">
+          <div class="relative h-72 bg-pro-obsidian overflow-hidden">
+            <img
+              src="https://angelo-roberto-bio.vercel.app/result2.jpg"
+              onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=700&q=80';"
+              alt="Resultado de Emagrecimento - Ângelo Roberto Personal Trainer"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-pro-obsidian via-transparent to-transparent"></div>
+            <span class="absolute bottom-3 left-3 px-3 py-1 rounded-full bg-pro-gold text-pro-obsidian text-xs font-extrabold">
+              Resultado de Emagrecimento
+            </span>
+          </div>
+        </div>
+
+        <div class="luxury-card rounded-3xl overflow-hidden group">
+          <div class="relative h-72 bg-pro-obsidian overflow-hidden">
+            <img
+              src="https://angelo-roberto-bio.vercel.app/result3.jpg"
+              onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1549060279-7e168fcee0c2?auto=format&fit=crop&w=700&q=80';"
+              alt="Resultado de Definição - Ângelo Roberto Personal Trainer"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-pro-obsidian via-transparent to-transparent"></div>
+            <span class="absolute bottom-3 left-3 px-3 py-1 rounded-full bg-pro-gold text-pro-obsidian text-xs font-extrabold">
+              Resultado de Definição
+            </span>
+          </div>
+        </div>
+
+        <div class="luxury-card rounded-3xl overflow-hidden group">
+          <div class="relative h-72 bg-pro-obsidian overflow-hidden">
+            <img
+              src="https://angelo-roberto-bio.vercel.app/result4.jpg"
+              onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1574680096145-d05b474e2155?auto=format&fit=crop&w=700&q=80';"
+              alt="Resultado de Definição Muscular - Ângelo Roberto Personal Trainer"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-pro-obsidian via-transparent to-transparent"></div>
+            <span class="absolute bottom-3 left-3 px-3 py-1 rounded-full bg-pro-gold text-pro-obsidian text-xs font-extrabold">
+              Resultado de Definição
+            </span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Depoimentos dos Alunos (Todos os 8 depoimentos reais preservados) -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-6 reveal">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-[0.25em] text-pro-goldBright">Nota 5.0 ★ no Google</span>
+          <h3 class="font-display text-3xl sm:text-4xl font-black text-pro-ivory mt-2">
+            O que dizem os alunos
+          </h3>
+        </div>
+        <a href="https://www.google.com/maps/place/%C3%82ngelo+Roberto/@-8.7576335,-63.8967633,17z/data=!3m1!4b1!4m6!3m5!1s0x92325d4ce4d609db:0xa357169f7b342458!8m2!3d-8.7576335!4d-63.8967633!16s%2Fg%2F11fr5610j0"
+           target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-pro-card border border-pro-border hover:border-pro-gold text-pro-ivory text-xs sm:text-sm font-display font-bold transition-all">
+          <span>Ver as 26 avaliações no Google Maps</span>
+          <span class="text-pro-goldBright">↗</span>
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5 reveal">
+        
+        <div class="luxury-card rounded-2xl p-6 flex flex-col justify-between">
+          <div>
+            <div class="text-pro-goldBright text-sm mb-3">★★★★★</div>
+            <p class="text-xs sm:text-sm text-pro-muted leading-relaxed mb-4">
+              "O Ângelo mudou totalmente minha visão sobre treino. Nunca tive tantos resultados em tão pouco tempo. O acompanhamento é excecional!"
+            </p>
+          </div>
+          <p class="text-xs font-bold text-pro-ivory border-t border-pro-border pt-3">Carlos M.</p>
+        </div>
+
+        <div class="luxury-card rounded-2xl p-6 flex flex-col justify-between">
+          <div>
+            <div class="text-pro-goldBright text-sm mb-3">★★★★★</div>
+            <p class="text-xs sm:text-sm text-pro-muted leading-relaxed mb-4">
+              "Sempre tive dificuldade em manter a constância, mas com a periodização e o suporte diário, treinar virou um hábito."
+            </p>
+          </div>
+          <p class="text-xs font-bold text-pro-ivory border-t border-pro-border pt-3">Mariana S.</p>
+        </div>
+
+        <div class="luxury-card rounded-2xl p-6 flex flex-col justify-between">
+          <div>
+            <div class="text-pro-goldBright text-sm mb-3">★★★★★</div>
+            <p class="text-xs sm:text-sm text-pro-muted leading-relaxed mb-4">
+              "Profissionalismo nota mil. Os treinos são na medida certa, respeitando os meus limites, mas sempre a desafiar-me a evoluir."
+            </p>
+          </div>
+          <p class="text-xs font-bold text-pro-ivory border-t border-pro-border pt-3">João P.</p>
+        </div>
+
+        <div class="luxury-card rounded-2xl p-6 flex flex-col justify-between">
+          <div>
+            <div class="text-pro-goldBright text-sm mb-3">★★★★★</div>
+            <p class="text-xs sm:text-sm text-pro-muted leading-relaxed mb-4">
+              "Excelente profissional, atencioso, sempre que tenho dúvidas quantos aos treinos e me dá uma aula de explicação e mais vejo o resultado dele fisicamente, nas alunas dele, meus parabéns, Ângelo."
+            </p>
+          </div>
+          <p class="text-xs font-bold text-pro-ivory border-t border-pro-border pt-3">Marcia Motta</p>
+        </div>
+
+        <div class="luxury-card rounded-2xl p-6 flex flex-col justify-between">
+          <div>
+            <div class="text-pro-goldBright text-sm mb-3">★★★★★</div>
+            <p class="text-xs sm:text-sm text-pro-muted leading-relaxed mb-4">
+              "Foi maravilhoso! Professor atencioso, competente e profissional."
+            </p>
+          </div>
+          <p class="text-xs font-bold text-pro-ivory border-t border-pro-border pt-3">Solange Almeida</p>
+        </div>
+
+        <div class="luxury-card rounded-2xl p-6 flex flex-col justify-between">
+          <div>
+            <div class="text-pro-goldBright text-sm mb-3">★★★★★</div>
+            <p class="text-xs sm:text-sm text-pro-muted leading-relaxed mb-4">
+              "O Ângelo é um Personal incrível, que se preocupa com todos os detalhes na etapa de construção de um bom plano de treino para seus alunos. Carismático, bem humorado, pontual e o melhor te traz excelentes resultados!"
+            </p>
+          </div>
+          <p class="text-xs font-bold text-pro-ivory border-t border-pro-border pt-3">Daiana Bernardino</p>
+        </div>
+
+        <div class="luxury-card rounded-2xl p-6 flex flex-col justify-between">
+          <div>
+            <div class="text-pro-goldBright text-sm mb-3">★★★★★</div>
+            <p class="text-xs sm:text-sm text-pro-muted leading-relaxed mb-4">
+              "Profissional extremamente competente. Atencioso, gente fina e profissional. Conhecimento técnico de qualidade e altamente qualificado. Consegui resultados incríveis com os seus ensinamentos meu amigo. Abraço"
+            </p>
+          </div>
+          <p class="text-xs font-bold text-pro-ivory border-t border-pro-border pt-3">Antônio Frota</p>
+        </div>
+
+        <div class="luxury-card rounded-2xl p-6 flex flex-col justify-between">
+          <div>
+            <div class="text-pro-goldBright text-sm mb-3">★★★★★</div>
+            <p class="text-xs sm:text-sm text-pro-muted leading-relaxed mb-4">
+              "Profissional altamente capacitado, atencioso e qualificado, entrega o resultado que o cliente precisa. Fiz uma biometria bioimpedância, altamente recomendo para quem quer alcançar seus resultados mais rápido possível!"
+            </p>
+          </div>
+          <p class="text-xs font-bold text-pro-ivory border-t border-pro-border pt-3">Alisson Ribeiro</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 6. PLANOS DE CONSULTORIA (VALORES E BENEFÍCIOS EXATOS) ==================== -->
+  <section id="planos" class="py-20 sm:py-28">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-2xl mx-auto mb-16 reveal">
+        <span class="text-xs font-bold uppercase tracking-[0.25em] text-pro-goldBright">Invista em Você</span>
+        <h2 class="font-display text-3xl sm:text-5xl font-black text-pro-ivory mt-2">
+          Planos de Consultoria
+        </h2>
+        <p class="text-sm sm:text-base text-pro-muted mt-3">
+          Escolha o ciclo ideal para sua evolução física e receba seu protocolo personalizado diretamente no aplicativo.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
+        
+        <!-- Plano 1: Mensal -->
+        <article class="luxury-card rounded-3xl p-8 flex flex-col justify-between reveal">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-xs font-bold uppercase tracking-widest text-pro-muted">Renovação Mensal</span>
+              <span class="px-3 py-1 rounded-full bg-pro-obsidian border border-pro-border text-xs font-semibold text-pro-muted">30 Dias</span>
+            </div>
+            <h3 class="font-display text-2xl font-extrabold text-pro-ivory">Mensal</h3>
+            <div class="mt-5 mb-6 pb-6 border-b border-pro-border">
+              <p class="font-display text-4xl sm:text-5xl font-black text-pro-ivory">
+                R$ 179,90
+              </p>
+              <span class="text-xs text-pro-muted">Mensal</span>
+            </div>
+
+            <ul class="space-y-3.5 text-sm text-pro-ivory/90 mb-8">
+              <li class="flex items-center gap-3"><span class="text-pro-goldBright font-bold">✓</span> Avaliação Postural</li>
+              <li class="flex items-center gap-3"><span class="text-pro-goldBright font-bold">✓</span> Treinos Personalizados</li>
+              <li class="flex items-center gap-3"><span class="text-pro-goldBright font-bold">✓</span> Ajustes Mensais</li>
+              <li class="flex items-center gap-3"><span class="text-pro-goldBright font-bold">✓</span> Feedbacks semanais</li>
+              <li class="flex items-center gap-3"><span class="text-pro-goldBright font-bold">✓</span> Pack de E-books</li>
+            </ul>
+          </div>
+
+          <button type="button" data-plan="Plano Mensal (R$ 179,90)"
+                  class="choose-plan-btn w-full py-4 px-6 rounded-full bg-pro-obsidian border border-pro-border hover:border-pro-gold text-pro-ivory hover:text-pro-goldBright font-display font-bold text-sm transition-all">
+            Quero Esse
+          </button>
+        </article>
+
+        <!-- Plano 2: Trimestral (O mais vendido — Destaque Dourado) -->
+        <article class="luxury-card rounded-3xl p-8 border-2 border-pro-gold shadow-gold-border flex flex-col justify-between relative lg:-translate-y-3 reveal">
+          <span class="absolute -top-3.5 left-1/2 -translate-x-1/2 px-4 py-1 rounded-full bg-pro-gold text-pro-obsidian font-display font-extrabold text-xs uppercase tracking-wider shadow-md whitespace-nowrap">
+            ★ O mais vendido
+          </span>
+
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-xs font-bold uppercase tracking-widest text-pro-goldBright">Comprometimento</span>
+              <span class="px-3 py-1 rounded-full bg-pro-gold/15 text-pro-goldBright text-xs font-bold">90 Dias</span>
+            </div>
+            <h3 class="font-display text-2xl font-extrabold text-pro-ivory">Trimestral</h3>
+            <div class="mt-5 mb-6 pb-6 border-b border-pro-border">
+              <p class="font-display text-4xl sm:text-5xl font-black text-pro-goldBright">
+                <span class="text-xl font-bold text-pro-ivory">3x</span> R$ 109,00
+              </p>
+              <span class="text-xs text-pro-muted">Recorrente</span>
+            </div>
+
+            <ul class="space-y-3.5 text-sm text-pro-ivory mb-8">
+              <li class="flex items-center gap-3"><span class="text-pro-goldBright font-bold">✓</span> Avaliação Postural</li>
+              <li class="flex items-center gap-3"><span class="text-pro-goldBright font-bold">✓</span> Treinos Periodizados</li>
+              <li class="flex items-center gap-3"><span class="text-pro-goldBright font-bold">✓</span> Plantão no Whatsapp</li>
+              <li class="flex items-center gap-3"><span class="text-pro-goldBright font-bold">✓</span> Ajustes semanais</li>
+              <li class="flex items-center gap-3"><span class="text-pro-goldBright font-bold">✓</span> Pack de E-books</li>
+            </ul>
+          </div>
+
+          <button type="button" data-plan="Plano Trimestral (3x R$ 109,00)"
+                  class="choose-plan-btn btn-gold w-full py-4 px-6 rounded-full font-display font-extrabold text-sm shadow-gold-glow">
+            Quero Esse
+          </button>
+        </article>
+
+        <!-- Plano 3: Semestral -->
+        <article class="luxury-card rounded-3xl p-8 flex flex-col justify-between reveal">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-xs font-bold uppercase tracking-widest text-pro-goldBright">Foco Total</span>
+              <span class="px-3 py-1 rounded-full bg-pro-obsidian border border-pro-border text-xs font-semibold text-pro-muted">180 Dias</span>
+            </div>
+            <h3 class="font-display text-2xl font-extrabold text-pro-ivory">Semestral</h3>
+            <div class="mt-5 mb-6 pb-6 border-b border-pro-border">
+              <p class="font-display text-4xl sm:text-5xl font-black text-pro-ivory">
+                <span class="text-xl font-bold text-pro-muted">6x</span> R$ 88,00
+              </p>
+              <span class="text-xs text-pro-muted">Recorrente • Melhor Custo-Benefício</span>
+            </div>
+
+            <ul class="space-y-3.5 text-sm text-pro-ivory/90 mb-8">
+              <li class="flex items-center gap-3"><span class="text-pro-goldBright font-bold">✓</span> Avaliação Postural</li>
+              <li class="flex items-center gap-3"><span class="text-pro-goldBright font-bold">✓</span> Treinos Periodizados</li>
+              <li class="flex items-center gap-3"><span class="text-pro-goldBright font-bold">✓</span> Suporte Completo</li>
+              <li class="flex items-center gap-3"><span class="text-pro-goldBright font-bold">✓</span> Ajustes semanais</li>
+              <li class="flex items-center gap-3"><span class="text-pro-goldBright font-bold">✓</span> Pack de E-books</li>
+            </ul>
+          </div>
+
+          <button type="button" data-plan="Plano Semestral (6x R$ 88,00)"
+                  class="choose-plan-btn w-full py-4 px-6 rounded-full bg-pro-obsidian border border-pro-border hover:border-pro-gold text-pro-ivory hover:text-pro-goldBright font-display font-bold text-sm transition-all">
+            Quero Esse
+          </button>
+        </article>
+
+      </div>
+
+      <!-- Link direto de dúvida -->
+      <div class="text-center mt-10 reveal">
+        <p class="text-sm text-pro-muted">
+          Dúvida sobre os planos?
+          <a href="https://wa.me/5569993923619?text=Ol%C3%A1%2C%20%C3%82ngelo%20Roberto!%20Tenho%20uma%20d%C3%BAvida%20sobre%20os%20planos%20de%20consultoria."
+             target="_blank" rel="noopener noreferrer"
+             class="text-pro-goldBright font-bold hover:underline ml-1">
+            Fale com o Treinador →
+          </a>
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== 7. PERGUNTAS FREQUENTES (FAQ ACORDEÃO) ==================== -->
+  <section id="faq" class="py-20 sm:py-24 bg-pro-dark/90 border-y border-pro-border">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center mb-12 reveal">
+        <span class="text-xs font-bold uppercase tracking-[0.25em] text-pro-goldBright">Tire Suas Dúvidas</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-black text-pro-ivory mt-2">
+          Perguntas Frequentes
+        </h2>
+      </div>
+
+      <div class="space-y-4 reveal" id="faq-accordion">
+        
+        <div class="luxury-card rounded-2xl overflow-hidden">
+          <button type="button" class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-display font-bold text-base text-pro-ivory">
+            <span>Como funciona a consultoria?</span>
+            <span class="faq-icon text-pro-goldBright text-xl font-bold transition-transform">+</span>
+          </button>
+          <div class="faq-content px-6 pb-5 text-sm text-pro-muted leading-relaxed">
+            Após a confirmação do pagamento, você responderá a um questionário detalhado sobre sua rotina, objetivos e histórico. Montarei um planejamento 100% personalizado para você acessar via app.
+          </div>
+        </div>
+
+        <div class="luxury-card rounded-2xl overflow-hidden">
+          <button type="button" class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-display font-bold text-base text-pro-ivory">
+            <span>Em quanto tempo vejo resultados?</span>
+            <span class="faq-icon text-pro-goldBright text-xl font-bold transition-transform">+</span>
+          </button>
+          <div class="faq-content hidden px-6 pb-5 text-sm text-pro-muted leading-relaxed">
+            Os primeiros resultados na disposição costumam aparecer logo nas semanas iniciais. Resultados estéticos visíveis e consolidados entre 4 a 8 semanas.
+          </div>
+        </div>
+
+        <div class="luxury-card rounded-2xl overflow-hidden">
+          <button type="button" class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-display font-bold text-base text-pro-ivory">
+            <span>Posso treinar em casa?</span>
+            <span class="faq-icon text-pro-goldBright text-xl font-bold transition-transform">+</span>
+          </button>
+          <div class="faq-content hidden px-6 pb-5 text-sm text-pro-muted leading-relaxed">
+            Sim. O treino é totalmente adaptado ao ambiente que você tem disponível (casa com ou sem equipamentos, condomínio ou academia completa).
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 8. APLICAÇÃO / AVALIAÇÃO INTERATIVA ==================== -->
+  <section id="aplicacao" class="py-20 sm:py-28">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="luxury-card rounded-3xl p-7 sm:p-12 border-pro-gold/45 shadow-premium reveal">
+        
+        <div class="text-center max-w-xl mx-auto mb-9">
+          <span class="text-xs font-bold uppercase tracking-[0.25em] text-pro-goldBright">Aplicação</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-black text-pro-ivory mt-2">
+            Comece Sua Transformação
+          </h2>
+          <p class="text-sm text-pro-muted mt-2">
+            Agende sua avaliação e dê o primeiro passo hoje. Preencha os campos abaixo para enviar sua aplicação diretamente ao WhatsApp <strong class="text-pro-goldBright">(69) 99392-3619</strong>.
+          </p>
+        </div>
+
+        <!-- Feedback Inline (sem alert) -->
+        <div id="application-feedback" class="hidden mb-6 p-4 rounded-2xl bg-pro-gold/15 border border-pro-gold text-sm text-pro-ivory text-center"></div>
+
+        <form id="trainer-application-form" class="space-y-6">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            
+            <!-- Plano de Interesse -->
+            <div>
+              <label for="app-plan" class="block text-xs font-bold uppercase tracking-wider text-pro-ivory mb-2">
+                Plano de Interesse
+              </label>
+              <select id="app-plan"
+                      class="w-full px-4 py-3.5 rounded-xl bg-pro-obsidian border border-pro-border text-pro-ivory font-medium focus:outline-none focus:border-pro-gold text-sm">
+                <option value="Ainda não sei / Quero recomendação">Ainda não sei / Quero recomendação</option>
+                <option value="Plano Mensal (R$ 179,90)">Plano Mensal (R$ 179,90)</option>
+                <option value="Plano Trimestral (3x R$ 109,00)" selected>Plano Trimestral (3x R$ 109,00)</option>
+                <option value="Plano Semestral (6x R$ 88,00)">Plano Semestral (6x R$ 88,00)</option>
+                <option value="Treino Presencial em Porto Velho - RO">Treino Presencial em Porto Velho - RO</option>
+              </select>
+            </div>
+
+            <!-- Seu Nome -->
+            <div>
+              <label for="app-name" class="block text-xs font-bold uppercase tracking-wider text-pro-ivory mb-2">
+                Seu Nome
+              </label>
+              <input type="text" id="app-name" required placeholder="Ex.: Lucas Almeida"
+                     class="w-full px-4 py-3.5 rounded-xl bg-pro-obsidian border border-pro-border text-pro-ivory placeholder:text-pro-muted/50 focus:outline-none focus:border-pro-gold text-sm" />
+            </div>
+
+            <!-- Idade -->
+            <div>
+              <label for="app-age" class="block text-xs font-bold uppercase tracking-wider text-pro-ivory mb-2">
+                Idade
+              </label>
+              <input type="number" id="app-age" min="14" max="95" required placeholder="Ex.: 32"
+                     class="w-full px-4 py-3.5 rounded-xl bg-pro-obsidian border border-pro-border text-pro-ivory placeholder:text-pro-muted/50 focus:outline-none focus:border-pro-gold text-sm" />
+            </div>
+
+            <!-- Nível Atual -->
+            <div>
+              <label for="app-level" class="block text-xs font-bold uppercase tracking-wider text-pro-ivory mb-2">
+                Nível Atual
+              </label>
+              <select id="app-level"
+                      class="w-full px-4 py-3.5 rounded-xl bg-pro-obsidian border border-pro-border text-pro-ivory font-medium focus:outline-none focus:border-pro-gold text-sm">
+                <option value="Iniciante">Iniciante</option>
+                <option value="Intermediário" selected>Intermediário</option>
+                <option value="Avançado">Avançado</option>
+              </select>
+            </div>
+
+          </div>
+
+          <!-- Possui lesões ou dores? -->
+          <div>
+            <label for="app-injuries" class="block text-xs font-bold uppercase tracking-wider text-pro-ivory mb-2">
+              Possui lesões ou dores?
+            </label>
+            <input type="text" id="app-injuries" placeholder="Ex.: Nenhuma / Dor leve no joelho direito / Lombalgia..."
+                   class="w-full px-4 py-3.5 rounded-xl bg-pro-obsidian border border-pro-border text-pro-ivory placeholder:text-pro-muted/50 focus:outline-none focus:border-pro-gold text-sm" />
+          </div>
+
+          <!-- Principal objetivo -->
+          <div>
+            <label for="app-goal" class="block text-xs font-bold uppercase tracking-wider text-pro-ivory mb-2">
+              Principal objetivo
+            </label>
+            <textarea id="app-goal" rows="2" required placeholder="Ex.: Perder 8kg de gordura, ganhar massa muscular e melhorar disposição..."
+                      class="w-full px-4 py-3 rounded-xl bg-pro-obsidian border border-pro-border text-pro-ivory placeholder:text-pro-muted/50 focus:outline-none focus:border-pro-gold text-sm"></textarea>
+          </div>
+
+          <button type="submit"
+                  class="btn-gold w-full py-4 px-6 rounded-full font-display font-extrabold text-base shadow-gold-glow flex items-center justify-center gap-3">
+            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+              <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+            </svg>
+            <span>Enviar Avaliação</span>
+          </button>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 9. LOCALIZAÇÃO & HORÁRIOS OFICIAIS DO GMN ==================== -->
+  <section id="localizacao" class="py-20 sm:py-28 bg-pro-dark/90 border-t border-pro-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="mb-12 reveal">
+        <span class="text-xs font-bold uppercase tracking-[0.25em] text-pro-goldBright">Atendimento Presencial &amp; Online</span>
+        <h2 class="font-display text-3xl sm:text-5xl font-black text-pro-ivory mt-2">
+          Localização &amp; Horários
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+        
+        <!-- Card de Dados Oficiais do GMN -->
+        <div class="lg:col-span-5 luxury-card rounded-3xl p-7 sm:p-8 flex flex-col justify-between reveal">
+          <div class="space-y-6">
+            
+            <!-- Endereço Oficial -->
+            <div class="flex items-start gap-4">
+              <div class="w-11 h-11 rounded-xl bg-pro-gold/15 border border-pro-gold/30 text-pro-goldBright flex items-center justify-center flex-shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="font-display text-base font-bold text-pro-ivory">Endereço</h3>
+                <p class="text-sm text-pro-muted mt-1 leading-relaxed">
+                  Av. Pinheiro Machado, 1805 B<br />
+                  São Cristóvão, Porto Velho - RO<br />
+                  CEP 76804-079
+                </p>
+                <button type="button" id="copy-address-btn"
+                        class="mt-2 inline-flex items-center gap-1.5 text-xs font-bold text-pro-goldBright hover:underline">
+                  <span id="copy-address-label">Copiar endereço completo</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Contato Direto -->
+            <div class="flex items-start gap-4 border-t border-pro-border pt-6">
+              <div class="w-11 h-11 rounded-xl bg-pro-gold/15 border border-pro-gold/30 text-pro-goldBright flex items-center justify-center flex-shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" />
+                </svg>
+              </div>
+              <div class="space-y-1">
+                <h3 class="font-display text-base font-bold text-pro-ivory">Contato &amp; Redes</h3>
+                <p class="text-sm text-pro-muted">
+                  WhatsApp: <a href="https://wa.me/5569993923619" target="_blank" rel="noopener noreferrer" class="text-pro-goldBright font-bold hover:underline">(69) 99392-3619</a>
+                </p>
+                <p class="text-sm text-pro-muted">
+                  Instagram: <a href="https://www.instagram.com/angelo.personal/" target="_blank" rel="noopener noreferrer" class="text-pro-ivory hover:text-pro-goldBright transition-colors">@angelo.personal</a>
+                </p>
+                <p class="text-sm text-pro-muted">
+                  Avaliação Google: <span class="text-pro-goldBright font-bold">5.0 ★ (26 avaliações)</span>
+                </p>
+              </div>
+            </div>
+
+            <!-- Horários Oficiais do GMN -->
+            <div class="flex items-start gap-4 border-t border-pro-border pt-6">
+              <div class="w-11 h-11 rounded-xl bg-pro-gold/15 border border-pro-gold/30 text-pro-goldBright flex items-center justify-center flex-shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+              </div>
+              <div class="w-full">
+                <h3 class="font-display text-base font-bold text-pro-ivory mb-2">Horário de Atendimento</h3>
+                <ul class="space-y-1 text-sm text-pro-muted">
+                  <li class="flex justify-between">
+                    <span>Segunda a Sexta</span>
+                    <span class="font-bold text-pro-ivory">09:00 às 18:00</span>
+                  </li>
+                  <li class="flex justify-between">
+                    <span>Sábado</span>
+                    <span class="font-bold text-pro-ivory">09:00 às 13:00</span>
+                  </li>
+                  <li class="flex justify-between">
+                    <span>Domingo</span>
+                    <span class="text-pro-muted/60">Fechado</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Botões Google Maps & Instagram -->
+          <div class="mt-8 pt-4 grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <a href="https://www.google.com/maps/place/%C3%82ngelo+Roberto/@-8.7576335,-63.8967633,17z/data=!3m1!4b1!4m6!3m5!1s0x92325d4ce4d609db:0xa357169f7b342458!8m2!3d-8.7576335!4d-63.8967633!16s%2Fg%2F11fr5610j0"
+               target="_blank" rel="noopener noreferrer"
+               class="btn-gold py-3.5 px-4 rounded-full font-display font-extrabold text-xs sm:text-sm inline-flex items-center justify-center gap-2">
+              <span>Abrir no Google Maps</span>
+            </a>
+            <a href="https://www.instagram.com/angelo.personal/"
+               target="_blank" rel="noopener noreferrer"
+               class="py-3.5 px-4 rounded-full bg-pro-obsidian border border-pro-border hover:border-pro-gold text-pro-goldBright font-display font-bold text-xs sm:text-sm inline-flex items-center justify-center gap-2 transition-all">
+              <span>@angelo.personal</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Mapa Oficial Incorporado (-8.7576335, -63.8967633) -->
+        <div class="lg:col-span-7 min-h-[380px] sm:min-h-[450px] rounded-3xl overflow-hidden border border-pro-border bg-pro-card shadow-premium reveal">
+          <iframe
+            title="Mapa de localização - Ângelo Roberto Personal Trainer em Porto Velho - RO"
+            src="https://maps.google.com/maps?q=-8.7576335,-63.8967633+(%C3%82ngelo%20Roberto%20Personal%20Trainer)&t=&z=17&ie=UTF8&iwloc=B&output=embed"
+            class="w-full h-full min-h-[380px] sm:min-h-[450px] border-0"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 10. FOOTER PREMIUM COM CRÉDITOS CONECTCORP ==================== -->
+  <footer class="bg-pro-obsidian border-t border-pro-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-8">
+        
+        <!-- Logotipo no Rodapé -->
+        <div class="flex items-center gap-3.5">
+          <div class="w-12 h-12 rounded-full bg-pro-obsidian border border-pro-gold/40 flex-shrink-0 overflow-hidden">
+            <svg viewBox="0 0 120 120" class="w-full h-full" role="img" aria-label="Ângelo Roberto Personal Trainer">
+              <circle cx="60" cy="60" r="57" fill="#090A0D" />
+              <circle cx="60" cy="60" r="52" fill="none" stroke="#FFFFFF" stroke-width="3.2" />
+              <circle cx="60" cy="60" r="46" fill="#12141A" />
+              <text x="60" y="75" text-anchor="middle" font-family="'Montserrat', sans-serif" font-weight="900" font-size="62" fill="#FFFFFF" letter-spacing="-3">AR</text>
+              <g fill="#090A0D">
+                <circle cx="61" cy="27" r="4.2" />
+                <path d="M56 32 C61 31, 65 34, 65 40 L63 53 L67 66 L61 81 L57 81 L60 66 L56 54 L52 63 L48 56 L54 46 L52 38 L46 43 L44 40 L52 33 Z" />
+                <path d="M52 61 L47 52 L50 50 L54 58 Z" />
+              </g>
+              <text x="60" y="88" text-anchor="middle" font-family="'Montserrat', sans-serif" font-weight="800" font-size="7.8" fill="#FFFFFF" letter-spacing="0.4">ÂNGELO ROBERTO</text>
+              <text x="60" y="96" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="500" font-size="5.6" fill="#C4FF00" letter-spacing="1.4">Personal Trainer</text>
+            </svg>
+          </div>
+          <div>
+            <p class="font-display font-extrabold text-base text-pro-ivory leading-tight">ÂNGELO ROBERTO</p>
+            <p class="text-xs text-pro-gold font-bold uppercase tracking-wider">Personal Trainer • Porto Velho - RO</p>
+          </div>
+        </div>
+
+        <!-- Links Rápidos -->
+        <div class="flex flex-wrap justify-center gap-6 text-xs sm:text-sm font-semibold text-pro-muted">
+          <a href="#sobre" class="hover:text-pro-goldBright transition-colors">O Método</a>
+          <a href="#metodologia" class="hover:text-pro-goldBright transition-colors">Como Funciona</a>
+          <a href="#resultados" class="hover:text-pro-goldBright transition-colors">Resultados</a>
+          <a href="#planos" class="hover:text-pro-goldBright transition-colors">Planos</a>
+          <a href="https://www.instagram.com/angelo.personal/" target="_blank" rel="noopener noreferrer" class="text-pro-goldBright hover:underline">@angelo.personal</a>
+        </div>
+
+        <!-- Dados Locais -->
+        <div class="text-center md:text-right text-xs text-pro-muted space-y-1">
+          <p class="text-pro-ivory font-semibold">Av. Pinheiro Machado, 1805 B • São Cristóvão, Porto Velho - RO</p>
+          <p>WhatsApp: (69) 99392-3619 • Nota 5.0 ★ (26 avaliações)</p>
+        </div>
+
+      </div>
+
+      <!-- Copyright & Créditos Obrigatórios -->
+      <div class="border-t border-pro-border mt-10 pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-pro-muted">
+        <p>&copy; <span id="current-year">2026</span> Ângelo Roberto Personal Trainer. Todos os direitos reservados.</p>
+        <p class="font-semibold text-pro-ivory">Desenvolvido por <a href="https://www.conectcorp.com.br" target="_blank" rel="noopener noreferrer" class="text-pro-goldBright hover:underline">CONECTCORP</a> Desenvolvimento de Empresas.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== BOTÃO FLUTUANTE WHATSAPP ==================== -->
+  <a href="https://wa.me/5569993923619?text=Ol%C3%A1%2C%20%C3%82ngelo%20Roberto!%20Vim%20pelo%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20a%20consultoria."
+     target="_blank" rel="noopener noreferrer"
+     aria-label="Falar com o Treinador Ângelo Roberto no WhatsApp"
+     class="whatsapp-float fixed bottom-5 right-5 z-50 bg-[#25D366] hover:bg-[#20bd5a] text-white p-4 rounded-full shadow-lg transition-transform hover:scale-105 flex items-center justify-center">
+    <svg class="w-7 h-7 fill-current" viewBox="0 0 24 24">
+      <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+    </svg>
+  </a>
+
+  <!-- ==================== JAVASCRIPT INTERATIVO ==================== -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const WHATSAPP_PHONE = '5569993923619';
+
+      // 1. Ano dinâmico
+      const yearEl = document.getElementById('current-year');
+      if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+      // 2. Menu Mobile
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const iconOpen = document.getElementById('icon-open');
+      const iconClose = document.getElementById('icon-close');
+
+      function toggleMobileMenu() {
+        const isHidden = mobileMenu.classList.contains('hidden');
+        mobileMenu.classList.toggle('hidden');
+        iconOpen.classList.toggle('hidden', isHidden);
+        iconClose.classList.toggle('hidden', !isHidden);
+      }
+
+      if (mobileBtn) mobileBtn.addEventListener('click', toggleMobileMenu);
+      document.querySelectorAll('.mobile-link').forEach(link => {
+        link.addEventListener('click', () => {
+          mobileMenu.classList.add('hidden');
+          iconOpen.classList.remove('hidden');
+          iconClose.classList.add('hidden');
+        });
+      });
+
+      // 3. Animação Reveal ao rolar
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.1 });
+
+      document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+      // 4. Acordeão Perguntas Frequentes (FAQ)
+      document.querySelectorAll('.faq-trigger').forEach(trigger => {
+        trigger.addEventListener('click', () => {
+          const content = trigger.nextElementSibling;
+          const icon = trigger.querySelector('.faq-icon');
+          const isHidden = content.classList.contains('hidden');
+
+          content.classList.toggle('hidden', !isHidden);
+          if (icon) {
+            icon.textContent = isHidden ? '−' : '+';
+          }
+        });
+      });
+
+      // 5. Seleção rápida dos Planos ("Quero Esse") -> Preenche Aplicação e rola suavemente
+      const appPlanSelect = document.getElementById('app-plan');
+      const applicationSection = document.getElementById('aplicacao');
+      const feedbackBox = document.getElementById('application-feedback');
+
+      document.querySelectorAll('.choose-plan-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const chosenPlan = btn.getAttribute('data-plan');
+          if (appPlanSelect && chosenPlan) {
+            appPlanSelect.value = chosenPlan;
+          }
+          if (applicationSection) {
+            applicationSection.scrollIntoView({ behavior: 'smooth' });
+          }
+          if (feedbackBox) {
+            feedbackBox.textContent = `${chosenPlan} selecionado! Preencha seus dados abaixo para enviar sua avaliação ao treinador.`;
+            feedbackBox.classList.remove('hidden');
+          }
+        });
+      });
+
+      // 6. Envio da Aplicação para o WhatsApp (69) 99392-3619
+      const appForm = document.getElementById('trainer-application-form');
+      if (appForm) {
+        appForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const plan = document.getElementById('app-plan').value;
+          const name = document.getElementById('app-name').value.trim();
+          const age = document.getElementById('app-age').value.trim();
+          const level = document.getElementById('app-level').value;
+          const injuries = document.getElementById('app-injuries').value.trim() || 'Nenhuma informada';
+          const goal = document.getElementById('app-goal').value.trim();
+
+          if (!name || !goal) {
+            feedbackBox.textContent = 'Por favor, preencha seu nome e seu principal objetivo antes de enviar.';
+            feedbackBox.classList.remove('hidden');
+            return;
+          }
+
+          const message =
+            `Olá, *Ângelo Roberto Personal Trainer*! Vim pelo site e acabei de preencher minha *Aplicação*:\n\n` +
+            `• *Plano de Interesse:* ${plan}\n` +
+            `• *Nome:* ${name}\n` +
+            `• *Idade:* ${age ? age + ' anos' : 'Não informada'}\n` +
+            `• *Nível Atual:* ${level}\n` +
+            `• *Lesões ou Dores:* ${injuries}\n` +
+            `• *Principal Objetivo:* ${goal}\n\n` +
+            `Quero dar o primeiro passo hoje!`;
+
+          const url = `https://wa.me/${WHATSAPP_PHONE}?text=${encodeURIComponent(message)}`;
+          feedbackBox.textContent = 'Abrindo WhatsApp do Treinador Ângelo Roberto com sua avaliação...';
+          feedbackBox.classList.remove('hidden');
+          window.open(url, '_blank', 'noopener,noreferrer');
+        });
+      }
+
+      // 7. Copiar Endereço Completo
+      const copyAddrBtn = document.getElementById('copy-address-btn');
+      const copyAddrLabel = document.getElementById('copy-address-label');
+      if (copyAddrBtn) {
+        copyAddrBtn.addEventListener('click', () => {
+          const address = 'Av. Pinheiro Machado, 1805 B - São Cristóvão, Porto Velho - RO, CEP 76804-079';
+          const temp = document.createElement('textarea');
+          temp.value = address;
+          document.body.appendChild(temp);
+          temp.select();
+          try {
+            document.execCommand('copy');
+            copyAddrLabel.textContent = 'Endereço copiado!';
+            setTimeout(() => {
+              copyAddrLabel.textContent = 'Copiar endereço completo';
+            }, 2500);
+          } catch (err) {
+            copyAddrLabel.textContent = 'Av. Pinheiro Machado, 1805 B';
+          }
+          document.body.removeChild(temp);
+        });
+      }
+    });
+  </script>
+</body>
+</html>
